@@ -1,5 +1,5 @@
 # Class Pancake Recipe
-Serves: 4
+Serves: 8
 ## Ingredients
 - 1 cup flour
 - 1 cup milk
